@@ -37,7 +37,6 @@
 | guests  | int    | not null             |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
-| reviewId        | int    | not, foreignKey     |
 
 ## Bookings
 | column          | data type | details               |
