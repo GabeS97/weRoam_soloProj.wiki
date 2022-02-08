@@ -17,6 +17,8 @@
 | id              | integer   | not null, primary key, increment |
 | userId        | integer    | not null, foreignKey     |
 | spotId        | integer    | not null, foreignKey     |
+| activityId        | integer    | not null, foreignKey     |
+| title | string    | not null              |
 | reviews | text    | not null              |
 | rating  | int    |              |
 | created_at      | datetime  | not null              |
@@ -26,15 +28,8 @@
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key, increment |
-| userId        | integer    | not null, foreignKey     |
-| address        | string    | not null     |
-| city        | string    | not null     |
-| state | string   | not null              |
-| country        | string    | not null     |
-| name        | string    | not null     |
-| price        | decimanl    | not null     |
-| description        | text    | not null     |
-| guests  | int    | not null             |
+| country | string   | not null              |
+| url | string   | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
@@ -55,12 +50,19 @@
 | id              | integer   | not null, primary key, increment |
 | spotId        | integer    | not null, foreignKey     |
 | userId        | integer    | not null, foreignKey     |
+| address        | string    | not null     |
+| city        | string    | not null     |
+| state        | string    | not null     |
+| name        | string    | not null     |
+| price        | decimanl    | not null     |
+| description        | text    | not null     |
+| guests  | int    | not null             |
 
 ## Images
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key, increment |
-| spotId        | integer    | not null, foreignKey     |
+| activityId        | integer    | not null, foreignKey     |
 | url        | varchar    | not null     |
 | createdAt        | timestamp    | not null     |
 | updatedAt        | timestamp    | not null     |
